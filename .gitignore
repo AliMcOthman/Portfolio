@@ -1,0 +1,18 @@
+# Database configuration
+config/database.php
+
+# Environment files
+.env
+.env.*
+
+# Local database files
+*.sql
+*.sqlite
+*.db
+
+# IDE files
+.idea/
+
+# Temporary files
+*.log
+.DS_Store

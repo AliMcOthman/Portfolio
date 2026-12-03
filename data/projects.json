@@ -1,0 +1,38 @@
+
+[
+  {
+    "title": "EasyOrder",
+    "pro_desc": "Eine PHP-basierte Webanwendung für die Verwaltung und Bearbeitung von Online-Bestellungen.",
+    "project_datum": "2026-09-16",
+    "github_url": "https://github.com/AliMcOthman/EasyOrder",
+    "image": "easyorder.png"
+  },
+  {
+    "title": "Praxisverwaltungssystem",
+    "pro_desc": "Eine JavaFX-Desktopanwendung zur Verwaltung einer medizinischen Praxis.",
+    "project_datum": "2026-10-13",
+    "github_url": "https://github.com/AliMcOthman/Praxisverwaltungssystem",
+    "image": "praxisverwaltungssystem.png"
+  },
+  {
+    "title": "chat-app",
+    "pro_desc": "Eine Echtzeit-Chat-Anwendung mit Node.js, Express, Socket.IO und SQLite. Unterstützt mehrere Benutzer, Live-Nachrichten, Benutzerlisten, Systemnachrichten beim Beitreten und Verlassen sowie die dauerhafte Speicherung von Nachrichten.",
+    "project_datum": "2026-10-14",
+    "github_url": "https://github.com/AliMcOthman/chat-app",
+    "image": "chat-app.png"
+  },
+  {
+    "title": "Alfa-Shop",
+    "pro_desc": "Ein Fullstack-Online-Shop mit React, TypeScript, Node.js, Express und SQLite. Das Projekt bietet eine Produktverwaltung und eine moderne Shop-Oberfläche.",
+    "project_datum": "2026-10-15",
+    "github_url": "https://github.com/AliMcOthman/Alfa-Shop",
+    "image": "alfa-shop.png"
+  },
+  {
+    "title": "Alfa-Show",
+    "pro_desc": "Eine Streaming-Plattform für Filme und TV-Serien mit Next.js, TypeScript, Prisma und SQLite. Mit Benutzerregistrierung, Login, Favoriten, Bewertungen und Integration der TMDB-API.",
+    "project_datum": "2026-11-13",
+    "github_url": "https://github.com/AliMcOthman/Alfa-Show",
+    "image": "alfa-show.png"
+  }
+]

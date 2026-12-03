@@ -1,0 +1,177 @@
+[
+  {
+    "name": "HTML5",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "CSS3",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "JavaScript",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "TypeScript",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "React.js",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "Vue.js",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "Redux",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "Bootstrap 5",
+    "category": "Frontend",
+    "level": null
+  },
+  {
+    "name": "Node.js",
+    "category": "Backend",
+    "level": null
+  },
+  {
+    "name": "Express.js",
+    "category": "Backend",
+    "level": null
+  },
+  {
+    "name": "PHP",
+    "category": "Backend",
+    "level": null
+  },
+  {
+    "name": "Laravel",
+    "category": "Backend",
+    "level": null
+  },
+  {
+    "name": "REST-APIs",
+    "category": "Backend",
+    "level": null
+  },
+  {
+    "name": "Objektorientierte Programmierung",
+    "category": "Backend",
+    "level": null
+  },
+  {
+    "name": "MySQL",
+    "category": "Datenbanken",
+    "level": null
+  },
+  {
+    "name": "SQLite",
+    "category": "Datenbanken",
+    "level": null
+  },
+  {
+    "name": "MS SQL Server",
+    "category": "Datenbanken",
+    "level": null
+  },
+  {
+    "name": "Sequelize ORM",
+    "category": "Datenbanken",
+    "level": null
+  },
+  {
+  "name": "Prisma ORM",
+  "category": "Datenbanken",
+  "level": null
+  },
+  {
+    "name": "Git",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "GitHub",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "Jira",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "IntelliJ IDEA",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "Eclipse",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "Visual Studio Code",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "WebStorm",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "Multer",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "JWT",
+    "category": "Tools",
+    "level": null
+  },
+  {
+    "name": "JavaScript / TypeScript",
+    "category": "Programmiersprachen",
+    "level": null
+  },
+  {
+    "name": "Java",
+    "category": "Programmiersprachen",
+    "level": null
+  },
+  {
+    "name": "Dart",
+    "category": "Programmiersprachen",
+    "level": null
+  },
+  {
+    "name": "C++",
+    "category": "Programmiersprachen",
+    "level": "Grundkenntnisse"
+  },
+  {
+    "name": "Arabisch",
+    "category": "Sprachen",
+    "level": "Muttersprache"
+  },
+  {
+    "name": "Deutsch",
+    "category": "Sprachen",
+    "level": "B1"
+  },
+  {
+    "name": "Englisch",
+    "category": "Sprachen",
+    "level": "B2"
+  }
+]
